@@ -97,7 +97,7 @@ const categories = [...new Set(products.map(p=>p.category))];
 
 // ---------- Estado ----------
 let cart = JSON.parse(localStorage.getItem('tb_cart') || '[]');
-let activeCategory = 'Waffles';
+let activeCategory = 'Tamaños';
 
 // ---------- DOM refs ----------
 const catalogEl = document.getElementById('catalog');
@@ -710,3 +710,4 @@ document.addEventListener("DOMContentLoaded", () => {
       .catch(() => alert("No se pudo copiar"));
   });
 });
+
